@@ -48,7 +48,7 @@ class Calculator {
             // 核心修改：保护负数情况
             let targetDiff = this.THE_FINAL - this.firstNumber;
             
-            // 如果用户输入的第一个数太大，我们强制让结果变为正数（或者你可以设置一个错误提示）
+            // 如果用户输入的第一个数太大，强制让结果变为正数
             if (targetDiff < 0) targetDiff = Math.abs(targetDiff);
             
             const targetStr = targetDiff.toString();
